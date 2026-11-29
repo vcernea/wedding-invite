@@ -40,6 +40,17 @@ export default function Footer() {
           </span>
         </div>
 
+        <div className="text-xs sm:text-sm text-[#fbe8a6] mb-2 font-sans">
+          <span>Contact Mire (Sergiu): </span>
+          <a
+            href={`https://wa.me/${weddingDetails.event.contactPhoneMireRaw}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline font-semibold hover:text-white"
+          >
+            {weddingDetails.event.contactPhoneMire}
+          </a>
+        </div>
         <div className="text-xs sm:text-sm text-[#fbe8a6] mb-8 font-sans">
           <span>Contact Mireasă (Alina): </span>
           <a
@@ -50,7 +61,6 @@ export default function Footer() {
           >
             {weddingDetails.event.contactPhone}
           </a>
-          <span className="text-white/70"> (Apel &amp; WhatsApp)</span>
         </div>
 
         <p className="font-['Cormorant_Garamond'] text-xl sm:text-2xl italic text-white/85 max-w-lg mx-auto mb-10 leading-relaxed">

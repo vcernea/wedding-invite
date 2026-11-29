@@ -25,7 +25,9 @@ export const weddingDetails = {
     googleMapsUrl: "https://maps.google.com/?q=Avegarden+Chisinau",
     wazeUrl: "https://waze.com/ul?q=Avegarden+Chisinau",
     contactPhone: "+373 789 20 561",
-    contactPhoneRaw: "37378920561",
+    contactPhoneRaw: "+37378920561",
+    contactPhoneMire: "+373 696 72 119",
+    contactPhoneMireRaw: "+37369672119",
     contactEmail: "nunta.alina.sergiu@gmail.com",
     rsvpDeadline: "1 Mai 2027"
   },
