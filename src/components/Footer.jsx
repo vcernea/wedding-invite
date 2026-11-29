@@ -74,7 +74,7 @@ export default function Footer() {
             className="inline-flex items-center space-x-2 px-6 py-3 rounded-full text-xs sm:text-sm font-bold uppercase tracking-wider bg-white/10 hover:bg-white/20 text-white border-2 border-white/25 transition-all hover:scale-105"
           >
             <ArrowUp className="w-4 h-4 text-[#d4af37]" />
-            <span>Înapoi la Începutul Invitației</span>
+            <span>Înapoi la începutul invitației</span>
           </button>
         </div>
 
